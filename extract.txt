@@ -1,0 +1,5 @@
+Automated extraction agent instructions:
+1. Open the interactive chart page.
+2. Parse the revenue data from the DOM/Canvas/SVG.
+3. Format as `{"assignment": "...", "values": {"D01": 12345, ...}}`.
+4. Save as `report.json` and push to the public GitHub repository.
